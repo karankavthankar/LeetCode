@@ -116,6 +116,7 @@ My LeetCode Solutions.........
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/karankavthankar/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/karankavthankar/LeetCode/tree/master/3110-score-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/karankavthankar/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3884-first-matching-character-from-both-ends](https://github.com/karankavthankar/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -147,6 +148,7 @@ My LeetCode Solutions.........
 | [0844-backspace-string-compare](https://github.com/karankavthankar/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2000-reverse-prefix-of-word](https://github.com/karankavthankar/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/karankavthankar/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/karankavthankar/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Monotonic Stack
 |  |
 | ------- |
