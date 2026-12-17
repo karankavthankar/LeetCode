@@ -99,6 +99,7 @@ My LeetCode Solutions.........
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/karankavthankar/LeetCode/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/karankavthankar/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0227-basic-calculator-ii](https://github.com/karankavthankar/LeetCode/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/karankavthankar/LeetCode/tree/master/0394-decode-string) |
@@ -201,6 +202,7 @@ My LeetCode Solutions.........
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/karankavthankar/LeetCode/tree/master/0022-generate-parentheses) |
 | [0856-score-of-parentheses](https://github.com/karankavthankar/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/karankavthankar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Design
@@ -263,6 +265,7 @@ My LeetCode Solutions.........
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/karankavthankar/LeetCode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/karankavthankar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/karankavthankar/LeetCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/karankavthankar/LeetCode/tree/master/0118-pascals-triangle) |
@@ -276,4 +279,8 @@ My LeetCode Solutions.........
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/karankavthankar/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/karankavthankar/LeetCode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
