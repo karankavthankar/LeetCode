@@ -7,6 +7,7 @@ My LeetCode Solutions.........
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/karankavthankar/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0078-subsets](https://github.com/karankavthankar/LeetCode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/karankavthankar/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/karankavthankar/LeetCode/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/karankavthankar/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -175,6 +176,7 @@ My LeetCode Solutions.........
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/karankavthankar/LeetCode/tree/master/0078-subsets) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/karankavthankar/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Math
 |  |
@@ -290,4 +292,5 @@ My LeetCode Solutions.........
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/karankavthankar/LeetCode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/karankavthankar/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
