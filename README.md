@@ -47,6 +47,7 @@ My LeetCode Solutions.........
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karankavthankar/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/karankavthankar/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/karankavthankar/LeetCode/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/karankavthankar/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/karankavthankar/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/karankavthankar/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -297,4 +298,8 @@ My LeetCode Solutions.........
 | ------- |
 | [0022-generate-parentheses](https://github.com/karankavthankar/LeetCode/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/karankavthankar/LeetCode/tree/master/0078-subsets) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/karankavthankar/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
